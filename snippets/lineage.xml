@@ -228,6 +228,9 @@
   
   <!-- GboardWu -->
   <project path="vendor/gboard" remote="github" name="murikbmx/gboard" revision="main" />
+
+  <!-- Weather app (widget, forecast, lock screen) -->
+  <project path="packages/apps/Weather" remote="github" name="murikbmx/android_packages_apps_Weather" revision="lineage-24.0" />
   
   <!-- MicroG -->
   <project path="vendor/partner_gms" remote="github" name="murikbmx/android_vendor_partner_gms" revision="master" />
