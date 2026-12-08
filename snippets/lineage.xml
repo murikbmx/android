@@ -231,6 +231,9 @@
 
   <!-- Weather app (widget, forecast, lock screen) -->
   <project path="packages/apps/Weather" remote="github" name="murikbmx/android_packages_apps_Weather" revision="lineage-24.0" />
+
+  <!-- Quick Tap: double tap on the back (Pixel, Columbus CHRE nanoapp) -->
+  <project path="packages/apps/ColumbusService" remote="github" name="murikbmx/android_packages_apps_ColumbusService" revision="lineage-24.0" />
   
   <!-- MicroG -->
   <project path="vendor/partner_gms" remote="github" name="murikbmx/android_vendor_partner_gms" revision="master" />
