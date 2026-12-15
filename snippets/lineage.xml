@@ -241,4 +241,13 @@
   
   <!-- GCam Photos Preview -->
   <project path="external/calyx/GCamPhotosPreview" remote="github" name="murikbmx/platform_external_calyx_GCamPhotosPreview" revision="main" />
+  
+  <!-- a52q -->
+  <project path="device/samsung/a52q" name="murikbmx/android_device_samsung_a52q" remote="github" revision="lineage-24.0" />
+  <project path="device/samsung/sm7125-common" name="murikbmx/android_device_samsung_sm7125-common" remote="github" revision="lineage-24.0" />
+  <project path="kernel/samsung/sm7125" name="LineageOS/android_kernel_samsung_sm7125" remote="github" revision="lineage-24.0" />
+  <project path="hardware/samsung" name="LineageOS/android_hardware_samsung" remote="github" revision="lineage-24.0" />
+  <project path="hardware/samsung_slsi/nfc" name="LineageOS/android_hardware_samsung_slsi_nfc" remote="github" revision="lineage-24.0" />
+  <project path="vendor/samsung/a52q" name="TheMuppets/proprietary_vendor_samsung_a52q" remote="github" revision="lineage-24.0" />
+  <project path="vendor/samsung/sm7125-common" name="TheMuppets/proprietary_vendor_samsung_sm7125-common" remote="github" revision="lineage-24.0" />
 </manifest>
